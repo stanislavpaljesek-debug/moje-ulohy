@@ -1,0 +1,8 @@
+supabase/.temp/
+supabase/.branches/
+supabase/functions/.env
+.env
+.env.*
+node_modules/
+backups/
+*.dump
